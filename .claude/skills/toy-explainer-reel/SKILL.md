@@ -28,7 +28,11 @@ Borrow technique (light, lens, pacing, structure). Invent the rest for every ree
 | 68-88% | Payoff | Same place as the hook, now working |
 | 88-100% | Button | A small human joke caused by the success |
 
+For business or human-interest stories, use `references/script-structure.md` instead of this table.
+
 ## Look
+**Default: bright daylight with ink outlines.** Hard sun, blue sky with clouds, detailed street or shop, worn paint and brick, thick black outlines on people, flat graphic faces. `scripts/daylight_outline_stills.py` renders this look. Make outlines as separate enlarged meshes that show back faces only; Blender's Solidify modifier turned the characters black. Send stills for approval before a long render, because a wrong look wastes the whole render.
+
 - Vertical 9:16. Subject in the middle third; captions sit around 75-80% height, so keep faces above that.
 - Materials do the work: brass, worn paint, wood grain, wet stone. Faces stay simple: dot eyes, thick brows, one mouth shape per emotion.
 - One hard key light, a cooler or complementary rim, warm practical lamps in frame.
